@@ -17,41 +17,12 @@ In the book's afterword the author writes: „na knihu si nenárokuji žádná a
 
 ## Status
 
-Statuses: `todo`, `draft`, `reviewed`, `final`.
+Progress is tracked in [the issues](https://github.com/nexu-21/Anag-translation/issues), one per file:
 
-| File | Status | Translator | Reviewer |
-|---|---|---|---|
-| 00a-obalka | todo | | |
-| 00b-venovani-a-podekovani | todo | | |
-| 00c-predmluva | todo | | |
-| 01-svoboda | todo | | |
-| 02-skolstvi | todo | | |
-| 03-indoktrinace | todo | | |
-| 04-poslusnost | todo | | |
-| 05-adultismus | todo | | |
-| 06-vedeni | todo | | |
-| 07-autorita | todo | | |
-| 08-stat | todo | | |
-| 09-demokracie | todo | | |
-| 10-etatismus | todo | | |
-| 11-zlocin | todo | | |
-| 12-anarchie | todo | | |
-| 13-revoluce | todo | | |
-| 14-politika | todo | | |
-| 15-osvobozeni | todo | | |
-| 16-neposlusnost | todo | | |
-| 17-seberozvoj | todo | | |
-| 18-sdileni | todo | | |
-| 19-praxe | todo | | |
-| 20-participace | todo | | |
-| 21-budoucnost | todo | | |
-| 22-laska | todo | | |
-| 23-doslov | todo | | |
-| 24-amen | todo | | |
-| 25-podporovatele | decide | | |
-| 26-zaver | decide | | |
-
-`decide`: not yet agreed whether it belongs in the English edition. `25-podporovatele` holds supporters' own texts and ads, which the author's statement may not cover. `26-zaver` ends with the Czech edition's colophon and ISBNs.
+- open, unclaimed: free to take
+- claimed in a comment: being translated
+- pull request open: in review
+- closed: reviewed and merged
 
 ## Building
 
